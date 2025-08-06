@@ -1,13 +1,25 @@
-/**
- * @format
- */
+// import { render, screen } from '@testing-library/react-native';
+// import App from '../App';
 
-import React from 'react';
-import ReactTestRenderer from 'react-test-renderer';
+// describe('Test App file', () => {
+//   test('Chekc is yest', () => {
+//     render(<App />);
+
+//     const text = screen.getByText('App Screen');
+//     expect(text).toBeOnTheScreen();
+//   });
+
+//   test('snapshot', () => {
+//     const ss = render(<App />);
+//     expect(ss).toMatchSnapshot();
+//   });
+// });
+
+import { render } from '@testing-library/react-native';
 import App from '../App';
 
-test('renders correctly', async () => {
-  await ReactTestRenderer.act(() => {
-    ReactTestRenderer.create(<App />);
+describe('Test App file', () => {
+  test('Chekc is yest', () => {
+    render(<App />);
   });
 });
